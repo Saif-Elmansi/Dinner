@@ -1,0 +1,70 @@
+@media screen and (min-width: 576px) {
+}
+
+/* شاشة ≥ 768px (md) */
+@media screen and (min-width: 768px) {
+}
+
+/* شاشة ≥ 992px (lg) */
+@media screen and (min-width: 992px) {
+  .navbar-collapse {
+    border-top: 1px solid #eee;
+    margin-top: 15px;
+    padding-top: 10px;
+  }
+
+  .link-text {
+    font-size: 16px;
+  }
+
+  .custom-link {
+    padding: 0;
+  }
+
+  .navbar-nav {
+    align-items: center;
+  }
+
+  .my-card {
+    border-top-left-radius: 25px;
+    border-top-right-radius: 0px;
+    border-bottom-left-radius: 25px;
+  }
+  .my-card img {
+    object-fit: cover !important;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 0px;
+    border-bottom-left-radius: 25px;
+  }
+  .body-recipe {
+    border-top-right-radius: 25px;
+    border-bottom-right-radius: 25px;
+  }
+  .details-recipe {
+    width: 90%;
+    margin: auto;
+    top: 85%;
+    left: 5%;
+  }
+  .span-rating {
+    top: 5%;
+    left: 5%;
+  }
+
+  .recipe-button {
+    font-size: 18px;
+    margin-left: 10px;
+  }
+  .recipe-button i {
+    margin-right: 10px;
+    font-size: 16px;
+  }
+}
+
+/* شاشة ≥ 1200px (xl) */
+@media screen and (min-width: 1200px) {
+}
+
+/* شاشة ≥ 1400px (xxl) */
+@media screen and (min-width: 1400px) {
+}
